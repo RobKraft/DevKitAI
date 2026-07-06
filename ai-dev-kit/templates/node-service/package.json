@@ -1,0 +1,12 @@
+{
+  \"name\": \"node-service-template\",
+  \"version\": \"1.0.0\",
+  \"main\": \"src/index.js\",
+  \"scripts\": {
+    \"start\": \"node src/index.js\",
+    \"test\": \"node test/test.js\"
+  },
+  \"dependencies\": {
+    \"express\": \"^4.19.0\"
+  }
+}

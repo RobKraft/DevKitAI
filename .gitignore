@@ -1,0 +1,12 @@
+# Each project under apps/ is its own independently-versioned repo (see e.g.
+# apps/local-govt-reporter-ai/.git) — not tracked here.
+apps/
+
+# Personal/session-specific local settings — not meant to be shared.
+.claude/settings.local.json
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
